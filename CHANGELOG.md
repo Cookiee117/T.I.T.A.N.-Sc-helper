@@ -3,6 +3,10 @@
 All notable changes to T.I.T.A.N. (Star Citizen flight helper). Versioning: first number = big changes, second = smaller changes, third = graphic changes and small patches.
 The history before the public release (internal builds 0.x to 3.7.0) is in `archive/changelog/CHANGELOG-pre-1.0.0.md`.
 
+## v1.3.2 (2026-12-12)
+
+- All non-critical alerts are silent during quantum travel, not only the thrusters warning (`quantum_keep_keys` in CONFIG lists the alerts that still get through).
+
 ## v1.3.1 (2026-12-12)
 
 - The "Thrusters warning" (voice, dashboard alert, overlay toast) is silent while quantum travel is active (qdrv annunciator, or speed above 1500 m/s) and for 12 seconds afterwards. Knobs `quantum_speed_ms` and `quantum_hold_s` in CONFIG.

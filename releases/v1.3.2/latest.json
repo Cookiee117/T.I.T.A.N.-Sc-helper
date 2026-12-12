@@ -1,0 +1,11 @@
+{
+ "version": "1.3.2",
+ "notes": "Minor changes",
+ "notes_it": "Modifiche minori",
+ "needs_runtime": 2,
+ "package": {
+  "url": "TITAN-update-1.3.2.zip",
+  "sha256": "726597a5a873d87b0e22cffe69c8ac200a772ba6542e4a9a66ab18e9383171d9",
+  "size": 1604182
+ }
+}
