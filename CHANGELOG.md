@@ -3,6 +3,10 @@
 All notable changes to T.I.T.A.N. (Star Citizen flight helper). Versioning: first number = big changes, second = smaller changes, third = graphic changes and small patches.
 The history before the public release (internal builds 0.x to 3.7.0) is in `archive/changelog/CHANGELOG-pre-1.0.0.md`.
 
+## v1.2.3 (2026-12-12)
+
+- **Database: missing ships now listed** (e.g. RSI Galaxy). Ships with no in-game name entry or an unusual record type were skipped. Every ship from the built-in ship list is now added as a ship, with a tidy fallback name if the game has no name, and a basic entry even if its record isn't found. Press Build database again to refresh.
+
 ## v1.2.2 (2026-12-12)
 
 - **Tablet / phone button in Setup** (next to Low power): turns LAN access on and off when you press it, so the Windows firewall prompt appears only then (allow Private networks). It shows the address to open on the tablet or phone, and the choice is remembered across restarts once pressed. The helper still starts local-only by default (`--lan` still works).

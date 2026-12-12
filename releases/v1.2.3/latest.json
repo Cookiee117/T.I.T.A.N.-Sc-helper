@@ -1,0 +1,11 @@
+{
+ "version": "1.2.3",
+ "notes": "Database: ships missing from the game data (e.g. RSI Galaxy) are now listed.",
+ "notes_it": "Database: le navi mancanti nei dati di gioco (es. RSI Galaxy) ora sono elencate.",
+ "needs_runtime": 2,
+ "package": {
+  "url": "TITAN-update-1.2.3.zip",
+  "sha256": "4b91175ed906fc69a3cf7e3619aa0ad286a81fb066905ec48e5aaa6583c9b723",
+  "size": 1404107
+ }
+}

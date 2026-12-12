@@ -1,0 +1,1 @@
+- **Database: missing ships now listed** (e.g. RSI Galaxy). Ships with no in-game name entry or an unusual record type were skipped. Every ship from the built-in ship list is now added as a ship, with a tidy fallback name if the game has no name, and a basic entry even if its record isn't found. Press Build database again to refresh.
