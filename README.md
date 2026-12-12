@@ -6,7 +6,7 @@
 
 ## Download (Windows)
 
-1. Go to **[Releases](../../releases/latest)** and download `TITAN-Flight-Helper-v1.0.0-windows.zip` (about 150 MB).
+1. Go to **[Releases](../../releases/latest)** and download `TITAN-Flight-Helper-vX.Y.Z-windows.zip` (about 150 MB, built automatically by GitHub for every release).
 2. **Unzip the whole folder** anywhere (Desktop is fine). Keep the `runtime` folder next to the `.exe` files. Do not run it from inside the zip.
 3. Double-click **`TITAN Flight Helper.exe`** while Star Citizen runs with telemetry on. The dashboard opens in its own window. No Python needed.
 4. Windows SmartScreen may warn about an unknown publisher: *More info, Run anyway*. The program is not code-signed.
