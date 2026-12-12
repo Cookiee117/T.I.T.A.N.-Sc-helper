@@ -3,6 +3,10 @@
 All notable changes to T.I.T.A.N. (Star Citizen flight helper). Versioning: first number = big changes, second = smaller changes, third = graphic changes and small patches.
 The history before the public release (internal builds 0.x to 3.7.0) is in `archive/changelog/CHANGELOG-pre-1.0.0.md`.
 
+## v1.1.1 (2026-12-12)
+
+- Armour 3D: a model is accepted only if it is bone-skinned (a worn mesh) and has no container, box, crate or stowed names; otherwise the export falls through the Female tag, Male tag, then the armour export with `--wear`. The model's source (method, vertices, record mesh path) is shown under the 3D view, and build diagnostics log the mesh paths and per-attempt results; the full record dump goes to `DATA/model-debug/<class>.txt`.
+
 ## v1.1.0 (2026-12-12)
 
 - Database: "How to get it" for every item (shops with aUEC price, loot, rewards, missions), built at the end of "Build database": press Build database once after updating to get the new data.

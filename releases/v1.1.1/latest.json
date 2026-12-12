@@ -1,0 +1,11 @@
+{
+ "version": "1.1.1",
+ "notes": "Armour 3D: only worn (bone-skinned) meshes accepted, source shown under the viewer.",
+ "notes_it": "Armature 3D: solo mesh indossate, origine mostrata sotto il visualizzatore.",
+ "needs_runtime": 2,
+ "package": {
+  "url": "TITAN-update-1.1.1.zip",
+  "sha256": "163113636498f4bed28065d6a75cdae1535dda766416780f301409724b79256e",
+  "size": 1349118
+ }
+}
