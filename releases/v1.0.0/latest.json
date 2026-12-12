@@ -1,0 +1,11 @@
+{
+ "version": "1.0.0",
+ "notes": "First public release.",
+ "notes_it": "Prima release pubblica.",
+ "needs_runtime": 2,
+ "package": {
+  "url": "TITAN-update-1.0.0.zip",
+  "sha256": "2488ba9c4378c6cc2941f678c5067f58a65ab7c4dbed48c237b12127348e701d",
+  "size": 1573795
+ }
+}

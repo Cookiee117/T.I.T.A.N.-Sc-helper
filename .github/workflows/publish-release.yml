@@ -1,0 +1,36 @@
+# Publishes a GitHub release when a branch claude/release-vX.Y.Z is pushed
+# containing releases/vX.Y.Z/{latest.json,TITAN-update-X.Y.Z.zip,NOTES.txt}.
+name: Publish release
+on:
+  push:
+    branches: ['claude/release-v*']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          V="${BRANCH#claude/release-v}"
+          [[ "$V" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "bad version $V"; exit 1; }
+          D="releases/v$V"
+          for f in latest.json "TITAN-update-$V.zip" NOTES.txt; do test -f "$D/$f" || { echo "missing $D/$f"; exit 1; }; done
+          if unzip -Z1 "$D/TITAN-update-$V.zip" | grep -qiE '(^|/)(settings\.json|logbook[^/]*\.db|\.env)$'; then echo "personal data in zip"; exit 1; fi
+          want=$(jq -r .package.sha256 "$D/latest.json")
+          [ "$want" = "$(sha256sum "$D/TITAN-update-$V.zip" | cut -d' ' -f1)" ] || { echo "sha mismatch"; exit 1; }
+          [ "$(jq -r .version "$D/latest.json")" = "$V" ] || { echo "version mismatch"; exit 1; }
+          if gh release view "v$V" >/dev/null 2>&1; then
+            # a release prepared by hand: allow only if still a draft (keeps its extra files, e.g. the big Windows zip)
+            [ "$(gh release view "v$V" --json isDraft -q .isDraft)" = "true" ] || { echo "release v$V already published"; exit 1; }
+            gh release upload "v$V" "$D/latest.json" "$D/TITAN-update-$V.zip" --clobber
+            gh release edit "v$V" --title "TITAN v$V" --notes-file "$D/NOTES.txt" --draft=false --latest
+          else
+            gh release create "v$V" "$D/latest.json" "$D/TITAN-update-$V.zip" \
+              --target "$GITHUB_SHA" --title "TITAN v$V" --notes-file "$D/NOTES.txt" --latest
+          fi

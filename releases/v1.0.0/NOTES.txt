@@ -1,0 +1,12 @@
+First public release of T.I.T.A.N., the unofficial Star Citizen flight helper (second-screen dashboard, spoken co-pilot, ship voice commands, logbook, G coach, blueprints, Stream Deck, one-click updates). English and Italian. GPL-3.0.
+
+INSTALL (Windows)
+1. Download TITAN-Flight-Helper-v1.0.0-windows.zip below (about 150 MB).
+2. Unzip the whole folder, keep "runtime" next to the .exe files.
+3. Run "TITAN Flight Helper.exe" while Star Citizen runs. SmartScreen: More info, Run anyway.
+4. First start downloads the speech models and voice (about 150 MB); afterwards it works offline.
+
+This copy already points at this repository: later versions install with Setup > Updates > Update.
+The small TITAN-update-1.0.0.zip and latest.json are for the in-app updater only; do not download them by hand.
+
+Unofficial fan tool, not affiliated with CIG or RSI. See THIRD-PARTY-NOTICES.md. The Windows build is lightly tested on real PCs: please report problems.
