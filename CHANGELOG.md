@@ -3,6 +3,10 @@
 All notable changes to T.I.T.A.N. (Star Citizen flight helper). Versioning: first number = big changes, second = smaller changes, third = graphic changes and small patches.
 The history before the public release (internal builds 0.x to 3.7.0) is in `archive/changelog/CHANGELOG-pre-1.0.0.md`.
 
+## v1.3.1 (2026-12-12)
+
+- The "Thrusters warning" (voice, dashboard alert, overlay toast) is silent while quantum travel is active (qdrv annunciator, or speed above 1500 m/s) and for 12 seconds afterwards. Knobs `quantum_speed_ms` and `quantum_hold_s` in CONFIG.
+
 ## v1.3.0 (2026-12-12)
 
 - **Landing angle with head/eye tracking (Tobii).** The HUD reader accepts the pitch ladder further from the screen centre (up to 85 % of half the screen, was 62 %), asks for more agreeing rungs the further out it is, lowers confidence gently instead of dropping the reading, and ignores a single wild read (a jump needs a second matching read). When the view is really turned away it still shows "no reading" instead of wrong angles. The D-BOX motion feed still wins when running. Only logic-tested: no Tobii HUD footage was available.
