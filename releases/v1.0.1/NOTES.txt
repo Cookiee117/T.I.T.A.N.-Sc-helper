@@ -1,0 +1,1 @@
+- Fix: armour pieces in the Blueprints and Database 3D viewer showed a default cube. Wearables are now exported with the gendered mesh (Male/Female) through StarBreaker's armour export, every exported model is checked (a placeholder box with fewer than 60 vertices is rejected and older cached boxes are deleted), and a clear message is shown when no real mesh exists.

@@ -1,0 +1,11 @@
+{
+ "version": "1.0.1",
+ "notes": "Fix: armour pieces showed a default cube in the 3D viewer.",
+ "notes_it": "Correzione: i pezzi di armatura mostravano un cubo nel visualizzatore 3D.",
+ "needs_runtime": 2,
+ "package": {
+  "url": "TITAN-update-1.0.1.zip",
+  "sha256": "41f4705e770e18cf6272b2639d0f97aa50ff1b6cc251318ac87008270599f488",
+  "size": 1339737
+ }
+}

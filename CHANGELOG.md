@@ -3,6 +3,10 @@
 All notable changes to T.I.T.A.N. (Star Citizen flight helper). Versioning: first number = big changes, second = smaller changes, third = graphic changes and small patches.
 The history before the public release (internal builds 0.x to 3.7.0) is in `archive/changelog/CHANGELOG-pre-1.0.0.md`.
 
+## v1.0.1 (2026-12-12)
+
+- Fix: armour pieces in the Blueprints and Database 3D viewer showed a default cube. Wearables are now exported with the gendered mesh (Male/Female) through StarBreaker's armour export, every exported model is checked (a placeholder box with fewer than 60 vertices is rejected and older cached boxes are deleted), and a clear message is shown when no real mesh exists.
+
 ## v1.0.0 (2026-12-12) – first public release
 
 Everything built so far, as one release:
@@ -20,4 +24,4 @@ Everything built so far, as one release:
 - **One-click updates** from this repository (Setup, Updates) and a **problem report** with scrubbed logs.
 - Windows build with no Python needed and no console window.
 
-Known limits: see the README. The Windows build is lightly tested on real PCs.
+Known limits: see the README. Tested on Windows by the author.
