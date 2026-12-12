@@ -1,0 +1,11 @@
+{
+ "version": "1.0.4",
+ "notes": "Fix: the window showed old screens after an update.",
+ "notes_it": "Correzione: dopo un aggiornamento la finestra mostrava le vecchie schermate.",
+ "needs_runtime": 2,
+ "package": {
+  "url": "TITAN-update-1.0.4.zip",
+  "sha256": "4111a0fa2499d4171ba137621ea39f0077eb5921b46a7939bcbe51eb85ba48be",
+  "size": 1344872
+ }
+}

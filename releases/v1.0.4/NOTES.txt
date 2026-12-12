@@ -1,0 +1,1 @@
+- Fix: the window showed old screens after an update (old pages, old version in the header). The cache is now cleared when the version changes, every asset is requested with the running version, and the version shown always comes from the running app.
