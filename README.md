@@ -20,7 +20,7 @@ The app already points at this repository. When a new version is released, open 
 
 ## Stream Deck plugin
 
-Optional. Download **[`streamdeck/TITAN-streamdeck-v1.1.2.streamDeckPlugin`](streamdeck/TITAN-streamdeck-v1.1.2.streamDeckPlugin)** (use the *Download raw file* button), then double-click it with the Elgato Stream Deck app open. It installs the plugin and the TITAN profile. The in-app updater does not touch the plugin, so grab a newer file from this folder when one is published.
+Optional. Download **[`streamdeck/TITAN-streamdeck-v1.2.2.streamDeckPlugin`](streamdeck/TITAN-streamdeck-v1.2.2.streamDeckPlugin)** (use the *Download raw file* button), then double-click it with the Elgato Stream Deck app open. It installs the plugin and the TITAN profile (if the profile does not appear, also double-click [`streamdeck/TITAN-streamdeck-profile-v1.2.2.streamDeckProfile`](streamdeck/TITAN-streamdeck-profile-v1.2.2.streamDeckProfile)). The in-app updater does not touch the plugin, so grab a newer file from this folder when one is published.
 
 ## Setup in short
 
