@@ -1,0 +1,16 @@
+aiohttp>=3.9
+grpcio>=1.60
+protobuf>=4.25
+anthropic>=2.20
+numpy
+scipy
+mss
+pillow
+vosk
+sounddevice
+keyboard
+piper-tts
+comtypes
+pyttsx3
+cryptography
+pywin32
