@@ -1,0 +1,11 @@
+{
+ "version": "1.4.0",
+ "notes": "Kill puns: T.I.T.A.N. notices your kills and comments with a pun (sarcasm mode).",
+ "notes_it": "Battute sulle uccisioni: T.I.T.A.N. nota le tue uccisioni e commenta (modalita sarcasmo).",
+ "needs_runtime": 2,
+ "package": {
+  "url": "TITAN-update-1.4.0.zip",
+  "sha256": "0f24573ec699fcd8dc1eb3379924da3b6155ad0c5f8a520300abaf5d70e52fc9",
+  "size": 1607363
+ }
+}
