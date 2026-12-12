@@ -3,6 +3,10 @@
 All notable changes to T.I.T.A.N. (Star Citizen flight helper). Versioning: first number = big changes, second = smaller changes, third = graphic changes and small patches.
 The history before the public release (internal builds 0.x to 3.7.0) is in `archive/changelog/CHANGELOG-pre-1.0.0.md`.
 
+## v1.0.3 (2026-12-12)
+
+- Updater: clearer errors, the helper is checked before the app closes (the app stays open and shows an error if the helper never reports in); removed the "Go back to previous version" button. Apps on 1.0.0 or 1.0.1 install this with their old updater code, so one manual install may still be needed.
+
 ## v1.0.2 (2026-12-12)
 
 - Every screen now fits a 1920x1080 window (and smaller, scaled) with no page scrolling: compact header and vitals strip, rail with a flexible T.I.T.A.N. panel, Systems in two columns, Logbook rearranged, Setup split into two panels (Setup & health / Updates, click a heading to switch), Blueprints and Database detail pages cover the screen with only their long text scrolling inside. Only inherently long lists (flights, callouts, key table, health list) scroll inside their panel.

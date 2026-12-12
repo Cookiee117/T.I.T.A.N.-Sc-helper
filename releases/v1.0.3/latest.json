@@ -1,0 +1,11 @@
+{
+ "version": "1.0.3",
+ "notes": "Updater: clearer errors, helper checked before the app closes; Go back button removed.",
+ "notes_it": "Aggiornamento: errori piu chiari, helper verificato prima della chiusura; rimosso il pulsante Torna indietro.",
+ "needs_runtime": 2,
+ "package": {
+  "url": "TITAN-update-1.0.3.zip",
+  "sha256": "e395cf0cf306829b10c8e7b332664c1ef640cb35ec3c2353c93c5c3f279c3cbc",
+  "size": 1344135
+ }
+}

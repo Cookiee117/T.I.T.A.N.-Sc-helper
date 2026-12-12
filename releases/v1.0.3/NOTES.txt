@@ -1,0 +1,1 @@
+- Updater: clearer errors, the helper is checked before the app closes (the app stays open and shows an error if the helper never reports in); removed the "Go back to previous version" button. Apps on 1.0.0 or 1.0.1 install this with their old updater code, so one manual install may still be needed.
