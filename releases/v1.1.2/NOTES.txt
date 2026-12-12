@@ -1,0 +1,1 @@
+- Stream Deck redesign: new key icons and layouts (plugin 1.1.2). The deck can now open the Blueprints and Database screens. The plugin is installed separately (`streamdeck/com.titan.schelper.streamDeckPlugin`); the one-click update only updates the app part.

@@ -1,0 +1,11 @@
+{
+ "version": "1.1.2",
+ "notes": "Stream Deck redesign: the deck can open Blueprints and Database (plugin installed separately).",
+ "notes_it": "Nuovo Stream Deck: apre Progetti e Database (plugin da installare a parte).",
+ "needs_runtime": 2,
+ "package": {
+  "url": "TITAN-update-1.1.2.zip",
+  "sha256": "0470cc343ed8f72000a17baf45d5872e1c95be34a51ecf5110ac64a7c9a9af5f",
+  "size": 1349248
+ }
+}

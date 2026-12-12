@@ -3,6 +3,10 @@
 All notable changes to T.I.T.A.N. (Star Citizen flight helper). Versioning: first number = big changes, second = smaller changes, third = graphic changes and small patches.
 The history before the public release (internal builds 0.x to 3.7.0) is in `archive/changelog/CHANGELOG-pre-1.0.0.md`.
 
+## v1.1.2 (2026-12-12)
+
+- Stream Deck redesign: new key icons and layouts (plugin 1.1.2). The deck can now open the Blueprints and Database screens. The plugin is installed separately (`streamdeck/com.titan.schelper.streamDeckPlugin`); the one-click update only updates the app part.
+
 ## v1.1.1 (2026-12-12)
 
 - Armour 3D: a model is accepted only if it is bone-skinned (a worn mesh) and has no container, box, crate or stowed names; otherwise the export falls through the Female tag, Male tag, then the armour export with `--wear`. The model's source (method, vertices, record mesh path) is shown under the 3D view, and build diagnostics log the mesh paths and per-attempt results; the full record dump goes to `DATA/model-debug/<class>.txt`.
