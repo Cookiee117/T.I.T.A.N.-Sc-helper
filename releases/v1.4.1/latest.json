@@ -1,0 +1,11 @@
+{
+ "version": "1.4.1",
+ "notes": "Specific weapon alert: Laser batteries empty or low, Weapons unpowered, instead of Weapons caution.",
+ "notes_it": "Allarme armi specifico: batterie laser vuote o basse, armi non alimentate, invece di Cautela armi.",
+ "needs_runtime": 2,
+ "package": {
+  "url": "TITAN-update-1.4.1.zip",
+  "sha256": "64081693ed6379b2941b1e360ccdb739cecae8f17c09a3e274e60d22d2bd45c0",
+  "size": 1607838
+ }
+}

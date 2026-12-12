@@ -3,6 +3,10 @@
 All notable changes to T.I.T.A.N. (Star Citizen flight helper). Versioning: first number = big changes, second = smaller changes, third = graphic changes and small patches.
 The history before the public release (internal builds 0.x to 3.7.0) is in `archive/changelog/CHANGELOG-pre-1.0.0.md`.
 
+## v1.4.1 (2026-12-12)
+
+- **Specific weapon alert.** When the weapons light comes on, T.I.T.A.N. now says what is wrong instead of "Weapons caution": "Laser batteries empty" (guns powered but none ready to fire), "Laser batteries low" (some not ready), "Weapons unpowered". Italian included. Other cases keep the old line. The game does not report ammo or capacitor level, so empty/overheated can't be told apart.
+
 ## v1.4.0 (2026-12-12)
 
 - **Kill puns.** T.I.T.A.N. notices your kills by himself (Game.log "Actor Death" lines, read-only). With sarcasm on, about one kill in three gets a pun (25 s apart, lowest priority, not during essential mode). Set "handle" in settings.json if your name isn't found. 14 new kill puns, English and Italian. Not heard in the game yet; the phone demo has no Game.log, so it does not play them.
