@@ -1,0 +1,11 @@
+{
+ "version": "1.1.0",
+ "notes": "Database: How to get it for every item (press Build database once). Armour 3D export tries more meshes. Cleaner values.",
+ "notes_it": "Database: Come ottenerlo per ogni oggetto (premi Costruisci database una volta). Armature 3D, valori piu puliti.",
+ "needs_runtime": 2,
+ "package": {
+  "url": "TITAN-update-1.1.0.zip",
+  "sha256": "1e7c46cef4c2d8796c9fcbed3eed88dd73abfce85fc8bc0d7c124a70937baadb",
+  "size": 1347947
+ }
+}

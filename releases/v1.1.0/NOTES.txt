@@ -1,0 +1,3 @@
+- Database: "How to get it" for every item (shops with aUEC price, loot, rewards, missions), built at the end of "Build database": press Build database once after updating to get the new data.
+- Armour in the 3D viewer: wearables need at least 1500 vertices, the Female, Male and armour exports are tried in turn, with per-attempt diagnostics.
+- Cleaner Database values: friendly names, merged dimensions, UI and grid keys hidden. Italian strings added. Blueprints and Database stay PC only.

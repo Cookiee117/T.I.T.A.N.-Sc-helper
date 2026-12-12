@@ -3,6 +3,12 @@
 All notable changes to T.I.T.A.N. (Star Citizen flight helper). Versioning: first number = big changes, second = smaller changes, third = graphic changes and small patches.
 The history before the public release (internal builds 0.x to 3.7.0) is in `archive/changelog/CHANGELOG-pre-1.0.0.md`.
 
+## v1.1.0 (2026-12-12)
+
+- Database: "How to get it" for every item (shops with aUEC price, loot, rewards, missions), built at the end of "Build database": press Build database once after updating to get the new data.
+- Armour in the 3D viewer: wearables need at least 1500 vertices, the Female, Male and armour exports are tried in turn, with per-attempt diagnostics.
+- Cleaner Database values: friendly names, merged dimensions, UI and grid keys hidden. Italian strings added. Blueprints and Database stay PC only.
+
 ## v1.0.4 (2026-12-12)
 
 - Fix: the window showed old screens after an update (old pages, old version in the header). The cache is now cleared when the version changes, every asset is requested with the running version, and the version shown always comes from the running app.
