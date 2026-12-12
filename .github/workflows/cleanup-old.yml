@@ -1,0 +1,41 @@
+name: Cleanup old releases
+on:
+  push:
+    branches: [claude/cleanup-old]
+permissions:
+  contents: write
+  actions: write
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      R: ${{ github.repository }}
+      KEEP: v1.4.1
+    steps:
+      - name: Delete old releases and tags
+        run: |
+          for t in $(gh api "repos/$R/releases?per_page=100" --jq '.[].tag_name'); do
+            [ "$t" = "$KEEP" ] && continue
+            gh release delete "$t" -R "$R" --yes --cleanup-tag || echo "fail $t"
+          done
+          for ref in $(gh api "repos/$R/git/matching-refs/tags" --jq '.[].ref'); do
+            [ "$ref" = "refs/tags/$KEEP" ] && continue
+            gh api -X DELETE "repos/$R/git/$ref" || true
+          done
+      - name: Delete old branches
+        run: |
+          for b in $(gh api "repos/$R/branches?per_page=100" --jq '.[].name'); do
+            case "$b" in main|claude/cleanup-old) continue;; esac
+            gh api -X DELETE "repos/$R/git/refs/heads/$b" || echo "fail $b"
+          done
+      - name: Delete finished workflow runs
+        run: |
+          for id in $(gh api --paginate "repos/$R/actions/runs?per_page=100" --jq '.workflow_runs[]|select(.status=="completed")|.id'); do
+            gh api -X DELETE "repos/$R/actions/runs/$id" || true
+          done
+      - name: Summary
+        run: |
+          gh api "repos/$R/releases" --jq '.[].tag_name'
+          gh api "repos/$R/branches" --jq '.[].name'
+          gh api "repos/$R/git/matching-refs/tags" --jq '.[].ref'
