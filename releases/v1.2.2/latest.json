@@ -1,0 +1,11 @@
+{
+ "version": "1.2.2",
+ "notes": "Tablet / phone button in Setup turns LAN access on and off; no firewall prompt until pressed.",
+ "notes_it": "Pulsante Tablet / telefono in Setup attiva e disattiva l'accesso LAN; nessun avviso firewall finche non lo premi.",
+ "needs_runtime": 2,
+ "package": {
+  "url": "TITAN-update-1.2.2.zip",
+  "sha256": "503d25fa4f7b71b2c745ae24588a934f28c472c56c69ae34aa87490e9644c9ec",
+  "size": 1403458
+ }
+}

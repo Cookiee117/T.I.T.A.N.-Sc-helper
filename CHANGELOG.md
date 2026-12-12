@@ -3,6 +3,15 @@
 All notable changes to T.I.T.A.N. (Star Citizen flight helper). Versioning: first number = big changes, second = smaller changes, third = graphic changes and small patches.
 The history before the public release (internal builds 0.x to 3.7.0) is in `archive/changelog/CHANGELOG-pre-1.0.0.md`.
 
+## v1.2.2 (2026-12-12)
+
+- **Tablet / phone button in Setup** (next to Low power): turns LAN access on and off when you press it, so the Windows firewall prompt appears only then (allow Private networks). It shows the address to open on the tablet or phone, and the choice is remembered across restarts once pressed. The helper still starts local-only by default (`--lan` still works).
+
+## v1.2.1 (2026-12-12)
+
+- **Tablet layout** for iPad and Android tablets (open the dashboard over your network): tablet stylesheet, keep-awake, home-screen icons and manifest. Only checked with headless emulation, not on a real tablet yet. The layout rules for narrow screens now apply up to 1099 px width.
+- Stream Deck plugin 1.2.1: fixed bundled profile (the old profile format was ignored by Stream Deck 7.x), plus a standalone `TITAN.streamDeckProfile` to double-click. The plugin is installed separately.
+
 ## v1.1.2 (2026-12-12)
 
 - Stream Deck redesign: new key icons and layouts (plugin 1.1.2). The deck can now open the Blueprints and Database screens. The plugin is installed separately (`streamdeck/com.titan.schelper.streamDeckPlugin`); the one-click update only updates the app part.
