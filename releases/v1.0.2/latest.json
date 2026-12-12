@@ -1,0 +1,11 @@
+{
+ "version": "1.0.2",
+ "notes": "Every screen fits 1920x1080 without scrolling. Setup is now the last screen (key 9).",
+ "notes_it": "Ogni schermata entra in 1920x1080 senza scorrimento. Setup e ora l'ultima schermata (tasto 9).",
+ "needs_runtime": 2,
+ "package": {
+  "url": "TITAN-update-1.0.2.zip",
+  "sha256": "fe1b36352293957d993b2c9d96cc453341df2f8290dab90d7598933acac4774a",
+  "size": 1343413
+ }
+}

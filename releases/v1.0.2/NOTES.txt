@@ -1,0 +1,3 @@
+- Every screen now fits a 1920x1080 window (and smaller, scaled) with no page scrolling: compact header and vitals strip, rail with a flexible T.I.T.A.N. panel, Systems in two columns, Logbook rearranged, Setup split into two panels (Setup & health / Updates, click a heading to switch), Blueprints and Database detail pages cover the screen with only their long text scrolling inside. Only inherently long lists (flights, callouts, key table, health list) scroll inside their panel.
+- Setup is now the last screen of the selector (key 9). Logbook is key 6, Blueprints 7, Database 8. Stream Deck screen numbers and all texts that mentioned "key 6" follow.
+- New files: web/fit.css, web/fit.js (load after brutal.css / before app.js).
