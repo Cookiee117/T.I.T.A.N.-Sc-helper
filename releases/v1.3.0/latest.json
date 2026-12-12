@@ -1,0 +1,11 @@
+{
+ "version": "1.3.0",
+ "notes": "How to get it completed (shop prices from UEX Corp data), landing angle with head/eye tracking, overlay ship graph.",
+ "notes_it": "Come ottenerlo completato (prezzi negozi da dati UEX Corp), angolo di atterraggio con head/eye tracking, grafico nave nell'overlay.",
+ "needs_runtime": 2,
+ "package": {
+  "url": "TITAN-update-1.3.0.zip",
+  "sha256": "ed6ffabe27e884b8e3b9905277e04b493b3b1e45f01a1b8daa1eecff1fb0cddf",
+  "size": 1603489
+ }
+}

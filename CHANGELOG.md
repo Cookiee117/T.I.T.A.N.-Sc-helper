@@ -3,6 +3,12 @@
 All notable changes to T.I.T.A.N. (Star Citizen flight helper). Versioning: first number = big changes, second = smaller changes, third = graphic changes and small patches.
 The history before the public release (internal builds 0.x to 3.7.0) is in `archive/changelog/CHANGELOG-pre-1.0.0.md`.
 
+## v1.3.0 (2026-12-12)
+
+- **Landing angle with head/eye tracking (Tobii).** The HUD reader accepts the pitch ladder further from the screen centre (up to 85 % of half the screen, was 62 %), asks for more agreeing rungs the further out it is, lowers confidence gently instead of dropping the reading, and ignores a single wild read (a jump needs a second matching read). When the view is really turned away it still shows "no reading" instead of wrong angles. The D-BOX motion feed still wins when running. Only logic-tested: no Tobii HUD footage was available.
+- **Overlay ship graph.** New "Ship graph" button in the overlay settings: while gear is down, the in-game overlay shows your ship (traced figure, rear view tilted by roll next to side view tilted by pitch), colour by grade, or "ATTITUDE: NO READING" when there is no angle. Italian included. New file `flighthelper/ship_figs.json`, rebuilt by `app/tools/make_fig_json.py` when the figures change. Rendering checked on Linux only; not run on real Windows yet.
+- **"How to get it" completed.** Every item and ship in the Database, and every blueprint, now shows where to buy it: shops with aUEC prices (buy, rent for ships, best sell prices), taken from bundled UEX Corp community data (about 2,500 items and ships, checked 2026-12-12, shown on the page with its date). Blueprint pages show the blueprint source (game files if found, else a clear note: not sold in shops, earned from contracts, reputation or loot, exact contract unknown) plus where to buy the finished item. If nothing is known the page now says "Exact source: unknown" instead of staying empty. New file `flighthelper/web_obtain.json`, rebuilt by `app/tools/build_web_obtain.py` each patch. Italian included.
+
 ## v1.2.3 (2026-12-12)
 
 - **Database: missing ships now listed** (e.g. RSI Galaxy). Ships with no in-game name entry or an unusual record type were skipped. Every ship from the built-in ship list is now added as a ship, with a tidy fallback name if the game has no name, and a basic entry even if its record isn't found. Press Build database again to refresh.

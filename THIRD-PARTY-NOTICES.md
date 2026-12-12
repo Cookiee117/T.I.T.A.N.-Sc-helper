@@ -21,6 +21,8 @@ T.I.T.A.N. itself is GPL-3.0-or-later. It bundles or downloads the components be
 | three.js (web/vendor/three) | MIT |
 | Barlow and Barlow Condensed fonts (Jeremy Tribby) | SIL Open Font License 1.1 |
 
+- **Shop locations and prices** (`flighthelper/web_obtain.json`): community-submitted data from **UEX Corp** (uexcorp.space, API 2.0), snapshot dated in the file; item ids matched to game class names with the id table of StarCitizenWiki/scunpacked-data (only ids used). Credit: UEX Corp and its contributors. Prices change with patches.
+
 ## Downloaded by the app at runtime (not shipped)
 
 - **Piper English voice `en_US-ryan-medium`** (rhasspy/piper-voices): the model is MIT, but the voice was trained on the RyanSpeech dataset, licensed **CC BY-NC-SA 4.0 (non-commercial)**. Use T.I.T.A.N. non-commercially.
