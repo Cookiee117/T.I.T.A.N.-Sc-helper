@@ -20,4 +20,4 @@ Everything built so far, as one release:
 - **One-click updates** from this repository (Setup, Updates) and a **problem report** with scrubbed logs.
 - Windows build with no Python needed and no console window.
 
-Known limits: see the README. The Windows build is lightly tested on real PCs.
+Known limits: see the README. Tested on Windows by the author.

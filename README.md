@@ -31,7 +31,7 @@ The app already points at this repository. When a new version is released, open 
 
 ## Known limits
 
-- Built and tested mostly outside Windows. The Windows exe, the app window, the overlay and the updater are only lightly tested on real PCs: expect rough edges and report them.
+- Tested on Windows by the author on a real PC. Different setups can still behave differently, so please report problems (Setup → Problem report).
 - Telemetry has no pitch/roll angles; the attitude graph needs screen reading or the D-BOX motion feed.
 - The in-game overlay is experimental (a grey square may show on some setups).
 - Blueprints data comes from your own game files; coverage depends on the game version.
