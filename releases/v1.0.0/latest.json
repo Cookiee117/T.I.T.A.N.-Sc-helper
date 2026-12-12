@@ -5,7 +5,7 @@
  "needs_runtime": 2,
  "package": {
   "url": "TITAN-update-1.0.0.zip",
-  "sha256": "2488ba9c4378c6cc2941f678c5067f58a65ab7c4dbed48c237b12127348e701d",
-  "size": 1573795
+  "sha256": "718776c007a45edb0069a0c64998196d20f4f05653ff9bed76fc534b681150e9",
+  "size": 1338600
  }
 }
